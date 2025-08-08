@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"test_cube\startup_stm32f429xx.o"
+"test_cube\main.o"
+"test_cube\gpio.o"
+"test_cube\usart.o"
+"test_cube\stm32f4xx_it.o"
+"test_cube\stm32f4xx_hal_msp.o"
+"test_cube\stm32f4xx_hal_tim.o"
+"test_cube\stm32f4xx_hal_tim_ex.o"
+"test_cube\stm32f4xx_hal_uart.o"
+"test_cube\stm32f4xx_hal_rcc.o"
+"test_cube\stm32f4xx_hal_rcc_ex.o"
+"test_cube\stm32f4xx_hal_flash.o"
+"test_cube\stm32f4xx_hal_flash_ex.o"
+"test_cube\stm32f4xx_hal_flash_ramfunc.o"
+"test_cube\stm32f4xx_hal_gpio.o"
+"test_cube\stm32f4xx_hal_dma_ex.o"
+"test_cube\stm32f4xx_hal_dma.o"
+"test_cube\stm32f4xx_hal_pwr.o"
+"test_cube\stm32f4xx_hal_pwr_ex.o"
+"test_cube\stm32f4xx_hal_cortex.o"
+"test_cube\stm32f4xx_hal.o"
+"test_cube\stm32f4xx_hal_exti.o"
+"test_cube\system_stm32f4xx.o"
+--strict --scatter "TEST_Cube\TEST_Cube.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TEST_Cube.map" -o TEST_Cube\TEST_Cube.axf
